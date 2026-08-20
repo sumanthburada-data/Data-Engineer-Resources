@@ -26,3 +26,40 @@ If I’m taking your Data Engineering Interview, these are the kind of real-worl
 2️⃣0️⃣ Design an end-to-end analytics pipeline that ingests from Event Hub, processes data in Databricks, stores it in Synapse, and powers dashboards in Power BI.
 
 Notice – these aren’t “theory” questions. They’re practical, scenario-based, and the exact type of questions top companies ask.
+
+
+
+
+Amazon DE-1 -> 45+LPA (100% SQL + Python + Pyspark contribution)
+Amazon DE2 -> 65+ LPA (70% SQL + Python + Pyspark contribution)
+Amazon DE 3 -> 85+ LPA (50% SQL + Python + Pyspark contribution)
+
+Google DE-1 -> 40+LPA (100% SQL + Python + Pyspark contribution)
+Google DE2 -> 60+ LPA (70% SQL + Python + Pyspark contribution)
+Google DE 3 -> 80+ LPA (50% SQL + Python + Pyspark contribution)
+
+Here are 15 most asked question on these 3 topics.
+
+𝗦𝗤𝗟
+
+1. How would you retrieve employee names and salaries for only those working in the Finance department?
+2. How would you write a single SQL statement to increase salaries by 10% for all employees in the IT department?
+3. How do you find duplicate emails in a Person table (show the query you’d use)?
+4. How do you get the second-highest salary from an Employee table (without using vendor-specific functions)?
+5. Given a table of numbers ordered by an index/position, how would you find values that appear at least three times consecutively?
+
+𝗣𝘆𝘁𝗵𝗼𝗻
+
+6. How would you process a very large CSV that doesn’t fit into memory using Python - outline approaches and tradeoffs?
+7. When an ETL Python script runs slowly, what concrete profiling and optimization steps would you take?
+8. How would you efficiently merge two very large datasets in Python when pandas isn’t feasible?
+9. How do you detect and handle missing or corrupted data in a Python data pipeline?
+10. Given a list of dictionaries, how would you group and aggregate in pure Python?
+
+𝗣𝘆𝘀𝗽𝗮𝗿𝗸
+
+11. What are the practical differences between RDDs, DataFrames, and Datasets - when would you choose each?
+12. Explain Spark’s lazy evaluation and the DAG execution model - how does that affect job design?
+13. What techniques do you use to optimize performance in PySpark jobs (shuffle reduction, caching, partitions, etc.)?
+14. How do you detect and mitigate data skew or imbalanced joins in Spark? Give concrete strategies.
+15. How would you implement a custom transformation with a PySpark UDF - when to use UDFs vs native Spark SQL functions and how to keep performance acceptable?
