@@ -1,0 +1,28 @@
+Data Engineer Interview Sets
+
+https://docs.google.com/spreadsheets/d/1w7us01U7wVs76W6hYUlLZv5yxvfUV8MByXDPshFpSoc/edit?gid=181919631#gid=181919631
+
+If I’m taking your Data Engineering Interview, these are the kind of real-world, scenario-driven questions you should be ready for:
+
+1️⃣ Write an SQL query to find the second highest salary from an employee table.
+2️⃣ How do you handle NULL values in SQL joins while ensuring data integrity?
+3️⃣ Write an SQL query to calculate customer churn rate over the last 6 months.
+4️⃣ Design a fact table for an e-commerce platform – what dimensions and measures would you include?
+5️⃣ Explain the difference between star schema and snowflake schema and when to choose each.
+6️⃣ Write a Python script to validate data quality and detect anomalies before loading.
+7️⃣ In PySpark, how would you efficiently join two very large DataFrames to avoid skew?
+8️⃣ Write PySpark code to find the top 3 customers by revenue per region.
+9️⃣ You are processing real-time data from Event Hub into Delta tables. How would you implement this?
+🔟 How do you implement schema evolution in Delta Lake without breaking existing jobs?
+1️⃣1️⃣ How would you implement Slowly Changing Dimensions (SCD Type 2) in a data warehouse?
+1️⃣2️⃣ Late-arriving data is detected in a batch pipeline – how do you ensure correctness of historical reporting?
+1️⃣3️⃣ How do you design a pipeline that supports both batch and streaming workloads simultaneously?
+1️⃣4️⃣ What is your approach to building incremental data loads in Azure Data Factory pipelines?
+1️⃣5️⃣ Your PySpark job is failing due to skewed joins. Walk through your debugging and optimization steps.
+1️⃣6️⃣ Explain the architecture of Azure Databricks integrated with Delta Lake in a production environment.
+1️⃣7️⃣ How do you optimize query performance and concurrency in a Synapse dedicated SQL pool?
+1️⃣8️⃣ Your data lake contains sensitive PII data. What best practices do you follow to secure data and manage secrets?
+1️⃣9️⃣ How do you establish end-to-end data lineage and governance using Microsoft Purview?
+2️⃣0️⃣ Design an end-to-end analytics pipeline that ingests from Event Hub, processes data in Databricks, stores it in Synapse, and powers dashboards in Power BI.
+
+Notice – these aren’t “theory” questions. They’re practical, scenario-based, and the exact type of questions top companies ask.
